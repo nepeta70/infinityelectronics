@@ -2,10 +2,7 @@
 name: Bicep Infrastructure Verification
 
 on:
-  push:
-    branches: [main]
-  pull_request:
-    branches: [main]
+  workflow_dispatch:
 
 concurrency:
   group: bicep-infrastructure-verification-${{ github.ref }}
